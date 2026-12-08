@@ -1,0 +1,95 @@
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 14px;
+    font-family: Arial, sans-serif;
+    background: #ebebeb;
+}
+
+body > main > button {
+    display: block;
+    margin: 15px auto;
+    padding: 10px 20px;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: min(96vw, 82dvh);
+    margin: auto;
+}
+
+#board button {
+    aspect-ratio: 1;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: white;
+    font-size: clamp(11px, 1.8vw, 18px);
+    font-weight: bold;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+}
+
+#board button[aria-pressed="true"] {
+    background: #dceafe;
+    border: 2px solid #2563eb;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    width: min(94vw, 650px);
+    margin: 15px auto;
+}
+
+nav button {
+    flex: 1;
+    padding: 14px;
+}
+
+button { cursor: pointer; font-family: inherit; }
+
+dialog {
+    width: min(95vw, 480px);
+    max-height: 90dvh;
+    border: 0;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+dialog::backdrop { background: #0008; }
+
+#qrcode {
+    display: flex;
+    justify-content: center;
+}
+
+#qrcode img, #qrcode canvas {
+    width: min(80vw, 340px);
+    height: auto;
+    margin: 10px auto;
+}
+
+#glossary {
+    margin-right: 0;
+    margin-left: auto;
+    height: 100dvh;
+    max-height: 100dvh;
+    width: min(400px, 90vw);
+    border-radius: 16px 0 0 16px;
+}
+
+#definitions p {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+}
+
+@media (min-width: 700px) {
+    #board { width: min(96vw, 82dvh, 900px); }
+    #board button { font-size: clamp(18px, 2.2vw, 26px); }
+}

@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bingo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main>
+        <section id="board"></section>
+
+        <nav>
+            <button onclick="openGlossary()">Begrippenlijst</button>
+            <button onclick="openQR()">QR-code</button>
+        </nav>
+        
+        <button onclick="newCard()">Nieuwe kaart</button>
+
+    </main>
+
+<dialog id="qr" onclick="if(event.target === this) this.close()">
+    <section id="qrcode"></section>
+</dialog>
+
+<dialog id="glossary" onclick="if(event.target === this) this.close()">
+    <h2>Begrippenlijst</h2>
+    <section id="definitions"></section>
+</dialog>
+
+</body>
+</html>
