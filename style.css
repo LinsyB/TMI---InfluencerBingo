@@ -117,3 +117,61 @@ dialog::backdrop {
         font-size: clamp(18px, 2.2vw, 26px);
     }
 }
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+
+    main > button,
+    nav,
+    dialog {
+        display: none !important;
+    }
+
+    #board.printing {
+        display: block;
+        width: 100%;
+        margin: 0;
+    }
+
+    .print-page {
+        width: 210mm;
+        height: 297mm;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        break-after: page;
+        margin: 0;
+    }
+
+    .print-page:last-child {
+        break-after: auto;
+    }
+
+    .print-board {
+        width: 170mm;
+        height: 170mm;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3mm;
+    }
+
+    .print-board div {
+        border: 1px solid black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 5mm;
+        font-size: 18pt;
+        font-weight: bold;
+    }
+}

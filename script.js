@@ -102,3 +102,33 @@ function checkBingo() {
         alert("BINGO!");
     }
 }
+
+function printCards() {
+    const amount = Number(prompt("Hoeveel kaarten wil je printen?"));
+
+    if (!Number.isInteger(amount) || amount < 1) return;
+
+    const originalHTML = board.innerHTML;
+    const originalClass = board.className;
+
+    board.innerHTML = Array.from({ length: amount }, () => {
+        const cardWords = [...words]
+            .sort(() => Math.random() - 0.5)
+            .slice(0, 9);
+
+        return `
+            <div class="print-page">
+                <div class="print-board">
+                    ${cardWords.map(word => `<div>${word}</div>`).join("")}
+                </div>
+            </div>
+        `;
+    }).join("");
+
+    board.classList.add("printing");
+
+    window.print();
+
+    board.innerHTML = originalHTML;
+    board.className = originalClass;
+}
