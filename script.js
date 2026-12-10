@@ -1,39 +1,46 @@
 
 // WOORDEN EN UITLEG //
 const words = [
-    "Schaarste",
-    "Urgentie",
-    "Social proof",
+    "Identificatie",
+    "Parasociale relatie",
+    "Authent",
+    "Expert",
+    "Aantrekkelijkheid",
+    "Sociale bew",
     "Autoriteit",
-    "Sympathie",
-    "Storytelling",
-    "FOMO",
+    "Emotionele beïnvloeding",
     "Herhaling",
-    "Wederkerigheid",
-    "Native advertising"
+    "Wij-zij denken",
+    "Anekdotisch bewijs",
+    "Schaar"
 ];
 
 const explanations = {
-    "Schaarste": "Het gevoel creëren dat een product bijna niet meer beschikbaar is.\nVoorbeeld: ‘Er zijn nog maar 10 exemplaren beschikbaar!’",
+    "Identificatie": "De influencer laat zien dat hij dezelfde interesses, ervaringen of problemen heeft als zijn volgers.\nVoorbeeld: ‘Ik had vroeger ook moeite met school, net als jullie.’",
 
-    "Urgentie": "Volgers onder druk zetten om snel iets te kopen.\nVoorbeeld: ‘Mijn kortingscode is alleen vandaag geldig.’",
+    "Parasociale relatie": "De influencer deelt veel persoonlijke informatie waardoor volgers het gevoel krijgen dat ze hem persoonlijk kennen.\nVoorbeeld: Dagelijkse vlogs over school, werk, vrienden en relaties.",
 
-    "Social proof": "Laten zien dat veel andere mensen het product gebruiken.\nVoorbeeld: ‘Iedereen op TikTok gebruikt dit product.’",
+    "Authent": "De influencer komt eerlijk en oprecht over, waardoor volgers hem sneller vertrouwen.\nVoorbeeld: ‘Ik gebruik dit product zelf al maanden.’",
 
-    "Autoriteit": "Zichzelf presenteren als deskundige, terwijl ze dat niet altijd zijn.\nVoorbeeld: Een influencer die voedingssupplementen aanbeveelt.",
+    "Expert": "De influencer presenteert zichzelf als iemand met veel kennis over een bepaald onderwerp.\nVoorbeeld: ‘Ik geef al vijf jaar fitnessadvies.’",
 
-    "Sympathie": "Inspelen op de persoonlijke band met volgers.\nVoorbeeld: ‘Omdat jullie zoveel voor mij betekenen, heb ik een kortingscode geregeld.’",
+    "Aantrekkelijkheid": "De influencer gebruikt zijn uiterlijk, succes of populariteit om geloofwaardig over te komen.\nVoorbeeld: Een influencer geeft financieel advies terwijl hij luxe auto's en vakanties laat zien.",
 
-    "Storytelling": "Een persoonlijk verhaal vertellen om een product te verkopen.\nVoorbeeld: ‘Sinds ik deze crème gebruik, is mijn huid zoveel beter geworden.’",
+    "Sociale bew": "Mensen vinden iets sneller betrouwbaar als veel anderen het ook gebruiken of geloven.\nVoorbeeld: ‘Meer dan één miljoen mensen volgen deze methode.’",
 
-    "FOMO": "Inspelen op de angst om iets te missen.\nVoorbeeld: ‘Deze trend wil je echt niet missen!’",
+    "Autoriteit": "De influencer gebruikt experts, onderzoeken of diploma's om zijn verhaal sterker te maken.\nVoorbeeld: ‘Onderzoekers hebben bewezen dat dit werkt.’",
 
-    "Herhaling": "Een product regelmatig laten terugkomen in content.\nVoorbeeld: Iedere ochtend hetzelfde product gebruiken in een video.",
+    "Emotionele beïnvloeding": "De influencer speelt in op gevoelens zoals angst, blijdschap of boosheid om mensen te overtuigen.\nVoorbeeld: ‘Als je dit niet weet, loop je een groot risico.’",
 
-    "Wederkerigheid": "Volgers het gevoel geven dat ze iets terug moeten doen.\nVoorbeeld: Gratis tips geven en vervolgens een betaalde cursus aanbieden.",
+    "Herhaling": "Dezelfde boodschap wordt vaak herhaald zodat mensen deze gaan onthouden en geloven.\nVoorbeeld: In elke video wordt hetzelfde product aanbevolen.",
 
-    "Native advertising": "Reclame verwerken in gewone content, waardoor het minder op reclame lijkt.\nVoorbeeld: Een gesponsord product verwerken in een ‘Get Ready With Me’-video."
+    "Wij-zij denken": "De influencer creëert een tegenstelling tussen zijn groep en anderen.\nVoorbeeld: ‘Wij weten hoe het echt zit, de media niet.’",
+
+    "Anekdotisch bewijs": "Een persoonlijke ervaring wordt gebruikt als bewijs voor een grotere conclusie.\nVoorbeeld: ‘Dit werkte voor mij, dus het werkt voor iedereen.’",
+
+    "Schaar": "Er wordt tijdsdruk gecreëerd zodat mensen snel een beslissing nemen.\nVoorbeeld: ‘Alleen vandaag beschikbaar, mis het niet!’"
 };
+
 
 const board = document.querySelector("#board");
 const qr = document.querySelector("#qr");

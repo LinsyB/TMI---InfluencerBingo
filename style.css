@@ -34,7 +34,7 @@ button {
     padding: 5px;
     border: 1px solid #ddd;
     border-radius: 10px;
-    font-size: clamp(11px, 1.8vw, 18px);
+    font-size: clamp(9px, 1.4vw, 14px);
     font-weight: bold;
     overflow-wrap: normal;
     word-break: normal;
@@ -114,7 +114,7 @@ dialog::backdrop {
     }
 
     #board button {
-        font-size: clamp(18px, 2.2vw, 26px);
+        font-size: clamp(14px, 1.7vw, 20px);
     }
 }
 
