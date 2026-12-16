@@ -20,6 +20,22 @@ button {
     -webkit-tap-highlight-color: transparent;
 }
 
+/* PRINTKNOP BOVENAAN */
+
+.print-button {
+    display: block;
+    width: min(94vw, 650px);
+    margin: 15px auto 20px;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: bold;
+    background: white;
+}
+
+/* BINGOKORT */
+
 #board {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -47,6 +63,8 @@ button {
     color: #171717;
 }
 
+/* NAVIGATIEKNOPPEN */
+
 nav {
     display: flex;
     gap: 10px;
@@ -62,13 +80,26 @@ nav button {
     font-size: 15px;
 }
 
-body > main > button {
+/* NIEUWE KAART */
+
+body > main > button:not(.print-button) {
     display: block;
     margin: 15px auto;
     padding: 10px 20px;
     border: 1px solid #ddd;
     border-radius: 9px;
 }
+
+/* BRONVERMELDING */
+
+.credits {
+    text-align: center;
+    font-size: 11px;
+    color: #888;
+    margin-top: 25px;
+}
+
+/* POP-UP VENSTERS */
 
 dialog {
     width: min(95vw, 480px);
@@ -82,6 +113,8 @@ dialog::backdrop {
     background: #0008;
 }
 
+/* QR-CODE */
+
 #qrcode {
     display: flex;
     justify-content: center;
@@ -93,6 +126,8 @@ dialog::backdrop {
     height: auto;
     margin: 10px auto;
 }
+
+/* BEGRIPPENLIJST */
 
 #glossary {
     margin-right: 0;
@@ -108,6 +143,8 @@ dialog::backdrop {
     border-bottom: 1px solid #eee;
 }
 
+/* GROTER SCHERM */
+
 @media (min-width: 700px) {
     #board {
         width: min(96vw, 82dvh, 900px);
@@ -117,6 +154,8 @@ dialog::backdrop {
         font-size: clamp(14px, 1.7vw, 20px);
     }
 }
+
+/* PRINTINSTELLINGEN */
 
 @page {
     size: A4;
@@ -132,7 +171,8 @@ dialog::backdrop {
 
     main > button,
     nav,
-    dialog {
+    dialog,
+    .credits {
         display: none !important;
     }
 

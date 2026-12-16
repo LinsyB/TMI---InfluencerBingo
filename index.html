@@ -12,6 +12,8 @@
 <body>
 
     <main>
+        <button class="print-button" onclick="printCards()">Print kaarten</button>
+
         <section id="board"></section>
 
         <nav>
@@ -20,8 +22,6 @@
         </nav>
 
         <button onclick="newCard()">Nieuwe kaart</button>
-        <button onclick="printCards()">Print kaart</button>
-
     </main>
 
 <dialog id="qr" onclick="if(event.target === this) this.close()">
@@ -35,3 +35,5 @@
 
 </body>
 </html>
+
+<!-- Deze site is gemaakt met hulp van ChatGPT -->
