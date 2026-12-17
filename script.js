@@ -1,78 +1,66 @@
 
 // WOORDEN EN UITLEG //
 const words = [
-    "Identificatie",
-    "Parasociale relatie",
-    "Authenticiteit",
+    "Herkenning",
+    "Gevoel van vriendschap",
+    "Eerlijkheid",
     "Expert",
-    "Aantrekkelijkheid",
-    "Sociale bewijskracht",
+    "Uitstraling",
+    "Groepsdruk",
     "Autoriteit",
-    "Emotionele beïnvloeding",
+    "Inspelen op gevoel",
     "Herhaling",
     "Wij-zij denken",
-    "Anekdotisch bewijs",
-    "Schaarste",
-    "Hook",
-    "Nieuwsgierigheid",
+    "Persoonlijk voorbeeld",
+    "Tijdsdruk",
+    "Pakkende opening",
     "Clickbait",
     "Snelle beelden",
-    "Emoties",
-    "Herkenbaarheid",
     "Storytelling",
     "Spanning opbouwen",
     "Direct aanspreken",
     "Cliffhanger",
-    "Loop (herhaling)",
     "Opvallende geluiden"
 ];
 
 const explanations = {
-    "Identificatie": "De influencer laat zien dat hij dezelfde interesses, ervaringen of problemen heeft als zijn volgers.\nVoorbeeld: ‘Ik had vroeger ook moeite met school, net als jullie.’",
+    "Herkenning": "De influencer laat zien dat hij dezelfde interesses, ervaringen of problemen heeft als zijn volgers.\nVoorbeeld: 'Ik had vroeger ook moeite met school, net als jullie.'",
 
-    "Parasociale relatie": "De influencer deelt veel persoonlijke informatie waardoor volgers het gevoel krijgen dat ze hem persoonlijk kennen.\nVoorbeeld: Dagelijkse vlogs over school, werk, vrienden en relaties.",
+    "Gevoel van vriendschap": "De influencer deelt veel persoonlijke informatie waardoor volgers het gevoel krijgen dat ze hem persoonlijk kennen.\nVoorbeeld: Dagelijkse vlogs over school, werk, vrienden en relaties.",
 
-    "Authenticiteit": "De influencer komt eerlijk en oprecht over, waardoor volgers hem sneller vertrouwen.\nVoorbeeld: ‘Ik gebruik dit product zelf al maanden.’",
+    "Eerlijkheid": "De influencer komt eerlijk en oprecht over, waardoor volgers hem sneller vertrouwen.\nVoorbeeld: 'Ik gebruik dit product zelf al maanden.'",
 
-    "Expert": "De influencer presenteert zichzelf als iemand met veel kennis over een bepaald onderwerp.\nVoorbeeld: ‘Ik geef al vijf jaar fitnessadvies.’",
+    "Expert": "De influencer presenteert zichzelf als iemand met veel kennis over een bepaald onderwerp.\nVoorbeeld: 'Ik geef al vijf jaar fitnessadvies.'",
 
-    "Aantrekkelijkheid": "De influencer gebruikt zijn uiterlijk, succes of populariteit om geloofwaardig over te komen.\nVoorbeeld: Een influencer geeft financieel advies terwijl hij luxe auto's en vakanties laat zien.",
+    "Uitstraling": "De influencer gebruikt zijn uiterlijk, succes of populariteit om geloofwaardig over te komen.\nVoorbeeld: Een influencer geeft financieel advies terwijl hij luxe auto's en vakanties laat zien.",
 
-    "Sociale bewijskracht": "Mensen vinden iets sneller betrouwbaar als veel anderen het ook gebruiken of geloven.\nVoorbeeld: ‘Meer dan één miljoen mensen volgen deze methode.’",
+    "Groepsdruk": "Mensen vinden iets sneller betrouwbaar als veel anderen het ook gebruiken of geloven.\nVoorbeeld: 'Meer dan één miljoen mensen volgen deze methode.'",
 
-    "Autoriteit": "De influencer gebruikt experts, onderzoeken of diploma's om zijn verhaal sterker te maken.\nVoorbeeld: ‘Onderzoekers hebben bewezen dat dit werkt.’",
+    "Autoriteit": "De influencer gebruikt experts, onderzoeken of diploma's om zijn verhaal sterker te maken.\nVoorbeeld: 'Onderzoekers hebben bewezen dat dit werkt.'",
 
-    "Emotionele beïnvloeding": "De influencer speelt in op gevoelens zoals angst, blijdschap of boosheid om mensen te overtuigen.\nVoorbeeld: ‘Als je dit niet weet, loop je een groot risico.’",
+    "Inspelen op gevoel": "De influencer speelt in op gevoelens zoals angst, blijdschap of boosheid om mensen te overtuigen.\nVoorbeeld: 'Als je dit niet weet, loop je een groot risico.'",
 
     "Herhaling": "Dezelfde boodschap wordt vaak herhaald zodat mensen deze gaan onthouden en geloven.\nVoorbeeld: In elke video wordt hetzelfde product aanbevolen.",
 
-    "Wij-zij denken": "De influencer creëert een tegenstelling tussen zijn groep en anderen.\nVoorbeeld: ‘Wij weten hoe het echt zit, de media niet.’",
+    "Wij-zij denken": "De influencer creëert een tegenstelling tussen zijn groep en anderen.\nVoorbeeld: 'Wij weten hoe het echt zit, de media niet.'",
 
-    "Anekdotisch bewijs": "Een persoonlijke ervaring wordt gebruikt als bewijs voor een grotere conclusie.\nVoorbeeld: ‘Dit werkte voor mij, dus het werkt voor iedereen.’",
+    "Persoonlijk voorbeeld": "Een persoonlijke ervaring wordt gebruikt als bewijs voor een grotere conclusie.\nVoorbeeld: 'Dit werkte voor mij, dus het werkt voor iedereen.'",
 
-    "Schaarste": "Er wordt tijdsdruk gecreëerd zodat mensen snel een beslissing nemen.\nVoorbeeld: ‘Alleen vandaag beschikbaar, mis het niet!’",
+    "Tijdsdruk": "Er wordt tijdsdruk gecreëerd zodat mensen snel een beslissing nemen.\nVoorbeeld: 'Alleen vandaag beschikbaar, mis het niet!'",
 
-    "Hook": "Direct aan het begin de aandacht van de kijker trekken.\nVoorbeeld: ‘Dit moet je echt weten!’",
+    "Pakkende opening": "Direct aan het begin de aandacht trekken.\nVoorbeeld: 'Dit moet je echt weten!'",
 
-    "Nieuwsgierigheid": "Informatie achterhouden, zodat iemand verder wil kijken.\nVoorbeeld: ‘Aan het einde vertel ik mijn grootste geheim.’",
-
-    "Clickbait": "Een opvallende of overdreven titel of afbeelding gebruiken.\nVoorbeeld: ‘Je gelooft nooit wat er daarna gebeurde!’",
+    "Clickbait": "Een opvallende of overdreven titel of afbeelding gebruiken.\nVoorbeeld: 'Je gelooft nooit wat er daarna gebeurde!'",
 
     "Snelle beelden": "Veel verschillende beelden achter elkaar laten zien, zodat de video niet saai wordt.\nVoorbeeld: Elke twee seconden een ander beeld.",
 
-    "Emoties": "Inspelen op gevoelens zoals verbazing, boosheid of blijdschap.\nVoorbeeld: Een schokkend of verdrietig verhaal vertellen.",
-
-    "Herkenbaarheid": "Situaties laten zien waarin kijkers zichzelf herkennen.\nVoorbeeld: ‘Iedereen heeft wel zo'n vriendin.’",
-
     "Storytelling": "Een verhaal vertellen waarvan mensen de afloop willen weten.\nVoorbeeld: Een influencer vertelt over een ongemakkelijke date.",
 
-    "Spanning opbouwen": "De belangrijkste informatie pas later vertellen.\nVoorbeeld: ‘Wacht maar tot je het resultaat ziet.’",
+    "Spanning opbouwen": "De belangrijkste informatie pas later vertellen.\nVoorbeeld: 'Wacht maar tot je het resultaat ziet.'",
 
-    "Direct aanspreken": "De kijker het gevoel geven dat de video speciaal voor hem of haar is.\nVoorbeeld: ‘Als jij dit ook doet, moet je even luisteren.’",
+    "Direct aanspreken": "De kijker het gevoel geven dat de video speciaal voor hem of haar is.\nVoorbeeld: 'Als jij dit ook doet, moet je even luisteren.'",
 
-    "Cliffhanger": "Een verhaal niet afmaken, zodat mensen ook de volgende video bekijken.\nVoorbeeld: ‘Volg mij voor deel 2.’",
-
-    "Loop (herhaling)": "Het einde van de video laten aansluiten op het begin, waardoor mensen ongemerkt opnieuw kijken.\nVoorbeeld: Een video die zonder duidelijke overgang opnieuw begint.",
+    "Cliffhanger": "Een verhaal niet afmaken, zodat mensen ook de volgende video bekijken.\nVoorbeeld: 'Volg mij voor deel 2.'",
 
     "Opvallende geluiden": "Muziek en geluidseffecten gebruiken om de aandacht vast te houden.\nVoorbeeld: Een populair TikTok-geluid gebruiken."
 };
